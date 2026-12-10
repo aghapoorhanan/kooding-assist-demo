@@ -16,7 +16,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Extract static site
-        run: unzip -q site-type.zip -d public
+        run: unzip -q site-ux.zip -d public
       - uses: actions/upload-pages-artifact@v4
         with:
           path: public
